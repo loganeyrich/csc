@@ -31,7 +31,7 @@ class Ship:
         self.screen = game.screen
         self.settings = game.settings
         self.screen_rect = game.screen.get_rect()
-        image_path = Path(__file__).with_name("spaceship.jpg")
+        image_path = Path(__file__).with_name("spaceship.png")
         self.image = pygame.image.load(str(image_path)).convert()
         self.rect = self.image.get_rect()
         self.rect.midleft = self.screen_rect.midleft
