@@ -16,6 +16,13 @@ class AlienInvasion:
         pygame.init()
 
         self.settings = Settings()
+
+        pygame.init()
+        pygame.mixer.init()
+        pygame.mixer.music.load("assignments/15_custom_game/media/music.wav")
+        pygame.mixer.music.set_volume(0.25)
+        pygame.mixer.music.play(-1)
+
         self.screen = pygame.display.set_mode(
             (self.settings.screen_width, self.settings.screen_height))
         self.background = pygame.image.load('assignments/15_custom_game/media/space.jpg')
